@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111510" />
+    <title>DODO Production — Créons quelque chose de beau.</title>
+    <meta
+      name="description"
+      content="Photo, vidéo, design et studio à Bou Argoub, Nabeul. Retrouvez tous les contacts de DODO Production et parlons de votre prochain projet."
+    />
+    <link rel="canonical" href="{{SITE_URL}}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_TN" />
+    <meta property="og:site_name" content="DODO Production" />
+    <meta
+      property="og:title"
+      content="DODO Production — Donnons vie à vos idées."
+    />
+    <meta
+      property="og:description"
+      content="Votre prochain projet commence par une rencontre. Photo, vidéo, design & studio en Tunisie."
+    />
+    <meta property="og:url" content="{{SITE_URL}}" />
+    <meta property="og:image" content="{{SITE_URL}}assets/social-cover.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/assets/studio-sans.woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contact">Aller aux contacts</a>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="/" aria-label="DODO Production — Accueil"
+          ><img
+            src="/assets/logo.webp"
+            width="146"
+            height="65"
+            alt="DODO Production"
+        /></a>
+        <span class="header-caption"
+          >STUDIO CRÉATIF <span>BOU ARGOUB, TUNISIE</span></span
+        >
+        <button
+          class="button button-small button-outline"
+          id="share-page"
+          type="button"
+        >
+          <span data-icon="share"></span><span>Partager</span>
+        </button>
+      </header>
+
+      <main id="contact">
+        <div class="contact-layout">
+          <section class="contact-content" aria-labelledby="page-title">
+            <p class="eyebrow">
+              <span class="little-star" aria-hidden="true">✳</span> VOTRE
+              VISION. NOTRE CRÉATIVITÉ.
+            </p>
+            <h1 id="page-title">
+              Donnons vie<br />à vos
+              <span class="accent-word"
+                >idées.<svg viewBox="0 0 300 18" aria-hidden="true">
+                  <path
+                    d="M4 12C78 1 190 0 296 8M28 17c83-8 178-9 240-6"
+                  /></svg
+              ></span>
+            </h1>
+            <p class="intro">
+              Une image, une histoire, une émotion.<br />Parlons de ce que nous
+              pouvons créer ensemble.
+            </p>
+
+            <div class="primary-actions">
+              <a class="button button-primary" href="tel:{{PHONE}}"
+                ><span data-icon="phone"></span>Parlons de votre projet</a
+              >
+              <a
+                class="button button-outline"
+                href="/dodo-production.vcf"
+                download
+                ><span data-icon="contact"></span>Enregistrer le contact</a
+              >
+            </div>
+
+            <div class="contact-list">
+              <a class="contact-row" href="tel:{{PHONE}}">
+                <span class="contact-icon" data-icon="phone"></span
+                ><span class="contact-detail"
+                  ><span class="row-label">UN APPEL, UNE IDÉE</span
+                  ><span class="row-value">{{PHONE_DISPLAY}}</span></span
+                ><span class="row-action"
+                  >Appeler<span data-icon="phone"></span
+                ></span>
+              </a>
+              <a class="contact-row" href="mailto:{{EMAIL}}">
+                <span class="contact-icon" data-icon="mail"></span
+                ><span class="contact-detail"
+                  ><span class="row-label">ÉCRIVEZ-NOUS</span
+                  ><span class="row-value">{{EMAIL}}</span></span
+                ><span class="row-action"
+                  >Écrire<span data-icon="mail"></span
+                ></span>
+              </a>
+              <a
+                class="contact-row"
+                href="{{MAP_URL}}"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-icon" data-icon="pin"></span
+                ><span class="contact-detail"
+                  ><span class="row-label">RENCONTRONS-NOUS</span
+                  ><span class="row-value">Bou Argoub, Nabeul</span
+                  ><span class="row-description"
+                    >{{STREET}} · 8040, Tunisie</span
+                  ></span
+                ><span class="row-action"
+                  >Itinéraire<span data-icon="pin"></span
+                ></span>
+              </a>
+              <a
+                class="contact-row"
+                href="{{PORTFOLIO_URL}}"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-icon" data-icon="globe"></span
+                ><span class="contact-detail"
+                  ><span class="row-label">ENTREZ DANS NOTRE UNIVERS</span
+                  ><span class="row-value"
+                    >Découvrir nos réalisations</span
+                  ></span
+                ><span class="row-action"
+                  >Portfolio<span data-icon="globe"></span
+                ></span>
+              </a>
+            </div>
+
+            <div class="social-section">
+              <span>Un peu plus de DODO.</span>
+              <div class="social-links">
+                <a
+                  href="{{INSTAGRAM}}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="DODO sur Instagram"
+                  ><span data-icon="instagram"></span
+                ></a>
+                <a
+                  href="{{FACEBOOK}}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="DODO sur Facebook"
+                  ><span data-icon="facebook"></span
+                ></a>
+                <a
+                  href="{{YOUTUBE}}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="DODO sur YouTube"
+                  ><span data-icon="youtube"></span
+                ></a>
+              </div>
+              <span class="social-line" aria-hidden="true"></span>
+            </div>
+          </section>
+
+          <aside class="visual-panel" aria-label="L’univers DODO Production">
+            <div class="visual-topline">
+              <span>CAPTURER. CRÉER. PRODUIRE.</span
+              ><span class="viewfinder" aria-hidden="true"></span>
+            </div>
+            <img
+              class="hero-image"
+              src="/assets/production.webp"
+              alt="Caméraman et caméra professionnelle sur un tournage aux lumières colorées"
+              width="900"
+              height="1100"
+              fetchpriority="high"
+            />
+            <div class="image-shade"></div>
+            <div class="visual-brand" aria-hidden="true">
+              dodo<span>production</span>
+            </div>
+            <div class="visual-bottom">
+              <div class="visual-copy">
+                <span class="eyebrow">LE SENS DE L’IMAGE.</span>
+                <p>Vos moments.<br />Notre regard.</p>
+                <span class="visual-location"
+                  ><span data-icon="pin"></span>Créé en Tunisie. Pour
+                  vous.</span
+                >
+              </div>
+              <button
+                class="qr-card"
+                type="button"
+                data-open-qr
+                aria-label="Afficher et télécharger le QR code DODO Production"
+              >
+                <img
+                  src="/qr/dodo-production.svg"
+                  width="108"
+                  height="108"
+                  alt="QR code vers dodo-prod.com"
+                /><span>Restons connectés<span data-icon="scan"></span></span>
+              </button>
+            </div>
+          </aside>
+        </div>
+
+        <section class="services-strip" aria-label="Nos expertises">
+          <span class="services-label">UN STUDIO.<br />TOUTES VOS IDÉES.</span>
+          <div class="services">
+            <a
+              href="{{PORTFOLIO_URL}}photographie"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span data-icon="camera"></span>Photographie</a
+            ><span class="service-divider" aria-hidden="true">✳</span
+            ><a
+              href="{{PORTFOLIO_URL}}video"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span data-icon="film"></span>Production vidéo</a
+            ><span class="service-divider" aria-hidden="true">✳</span
+            ><a
+              href="{{PORTFOLIO_URL}}graphic-design"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span data-icon="design"></span>Graphic design</a
+            ><span class="service-divider" aria-hidden="true">✳</span
+            ><a
+              href="{{PORTFOLIO_URL}}location"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span data-icon="studio"></span>Location de studio</a
+            >
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>© <span id="year">2026</span> DODO Production</span
+        ><a href="{{SITE_URL}}">dodo-prod.com</a
+        ><span
+          >De l’idée à l’émotion.<span class="footer-star" aria-hidden="true"
+            >✳</span
+          ></span
+        >
+      </footer>
+    </div>
+
+    <dialog id="qr-dialog" aria-labelledby="qr-title">
+      <div class="dialog-inner">
+        <button
+          class="dialog-close"
+          type="button"
+          id="close-qr"
+          aria-label="Fermer"
+        >
+          <span data-icon="close"></span>
+        </button>
+        <p class="eyebrow">UN SCAN. UNE RENCONTRE.</p>
+        <h2 id="qr-title">Gardons le contact.</h2>
+        <p class="dialog-copy">
+          Scannez ce code pour retrouver<br />tout l’univers DODO Production.
+        </p>
+        <img
+          class="dialog-qr"
+          src="/qr/dodo-production.svg"
+          alt="QR code vers https://dodo-prod.com/"
+          width="260"
+          height="260"
+        /><span class="dialog-domain">dodo-prod.com</span
+        ><a
+          class="button button-primary"
+          href="/qr/dodo-production.png"
+          download="dodo-production-qr.png"
+          ><span data-icon="download"></span>Télécharger le QR code</a
+        ><button class="text-button" id="copy-link" type="button">
+          <span data-icon="link"></span>Copier le lien
+        </button>
+      </div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <noscript
+      ><p class="noscript-note">
+        Retrouvez-nous sur dodo-prod.com. Tous nos liens de contact fonctionnent
+        sans JavaScript.
+      </p></noscript
+    >
+  </body>
+</html>
