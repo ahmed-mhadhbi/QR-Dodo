@@ -193,26 +193,20 @@
             </div>
             <div class="visual-bottom">
               <div class="visual-copy">
-                <span class="eyebrow">LE SENS DE L’IMAGE.</span>
-                <p>Vos moments.<br />Notre regard.</p>
+                <span class="eyebrow">L’UNIVERS DODO.</span>
+                <p>Place aux<br />images.</p>
                 <span class="visual-location"
                   ><span data-icon="pin"></span>Créé en Tunisie. Pour
                   vous.</span
                 >
               </div>
-              <button
-                class="qr-card"
-                type="button"
-                data-open-qr
-                aria-label="Afficher et télécharger le QR code DODO Production"
+              <a
+                class="button button-primary portfolio-button"
+                href="{{PORTFOLIO_URL}}"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><span data-icon="globe"></span>Découvrir nos réalisations</a
               >
-                <img
-                  src="/qr/dodo-production.svg"
-                  width="108"
-                  height="108"
-                  alt="QR code vers dodo-prod.com"
-                /><span>Restons connectés<span data-icon="scan"></span></span>
-              </button>
             </div>
           </aside>
         </div>
@@ -259,38 +253,6 @@
       </footer>
     </div>
 
-    <dialog id="qr-dialog" aria-labelledby="qr-title">
-      <div class="dialog-inner">
-        <button
-          class="dialog-close"
-          type="button"
-          id="close-qr"
-          aria-label="Fermer"
-        >
-          <span data-icon="close"></span>
-        </button>
-        <p class="eyebrow">UN SCAN. UNE RENCONTRE.</p>
-        <h2 id="qr-title">Gardons le contact.</h2>
-        <p class="dialog-copy">
-          Scannez ce code pour retrouver<br />tout l’univers DODO Production.
-        </p>
-        <img
-          class="dialog-qr"
-          src="/qr/dodo-production.svg"
-          alt="QR code vers https://dodo-prod.com/"
-          width="260"
-          height="260"
-        /><span class="dialog-domain">dodo-prod.com</span
-        ><a
-          class="button button-primary"
-          href="/qr/dodo-production.png"
-          download="dodo-production-qr.png"
-          ><span data-icon="download"></span>Télécharger le QR code</a
-        ><button class="text-button" id="copy-link" type="button">
-          <span data-icon="link"></span>Copier le lien
-        </button>
-      </div>
-    </dialog>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <noscript
       ><p class="noscript-note">

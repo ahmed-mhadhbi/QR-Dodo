@@ -1,6 +1,6 @@
 # DODO Production — Contact page
 
-A standalone, responsive French contact page for **https://dodo-prod.com/**. Built with HTML, CSS and a small JavaScript bundle. Includes the existing DODO logo and production imagery, phone and email links, Google Maps directions, social links, a downloadable vCard, native sharing with a clipboard fallback, and a QR download dialog.
+A standalone, responsive French contact page for **https://dodo-prod.com/**. Built with HTML, CSS and a small JavaScript bundle. Includes the existing DODO logo and production imagery, phone and email links, Google Maps directions, social links, a downloadable vCard, native sharing with a clipboard fallback, and a direct portfolio invitation. QR files are available separately for print; no QR code is displayed on the page.
 
 ## Local preview
 
@@ -25,7 +25,7 @@ Edit `business.json` and run `npm run build`. The build updates the page links, 
 
 - Domain confirmed by the owner: `dodo-prod.com` (OVHcloud).
 - Telephone from the existing site: `+216 58 147 223`. Its old `tel:` link used a different number; this page uses the displayed Tunisian number.
-- **Email copied from the existing site: `hello@prod.co`. Confirm this inbox before launch.** A purchased domain does not automatically create an email account. Replace it in `business.json` if your actual business email differs.
+- Business email: `contact@dodo-prod.com`.
 - Address, Instagram, Facebook and YouTube copied from the existing project. TikTok was omitted because the original link was only `#`.
 - Portfolio links retain `https://prod-company-site.vercel.app/` and its service pages.
 
